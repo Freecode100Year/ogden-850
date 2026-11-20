@@ -3,7 +3,7 @@
 C.K. Ogden 1930 年设计的 Basic English 850 个核心词，中英双语，每个词都有释义、例句、近义词和发音，还能卡片练习。
 
 - **网页版**：<https://ogden-850-bsz.pages.dev/>（打开过一次后，没网也能打开）
-- **安卓 App**：在下载页 [dl.freedom8964.com](https://dl.freedom8964.com/) 下载 `ogden-850-v1.0.0-Android-离线版.apk`，完全离线，自带英音 / 美音录音
+- **安卓 App**：在 [GitHub Releases](https://github.com/Freecode100Year/ogden-850/releases) 下载 `ogden-850.apk`，或在下载页 [dl.freedom8964.com](https://dl.freedom8964.com/) 下载 `ogden-850-v1.0.0-Android-离线版.apk`，完全离线，自带英音 / 美音录音
 
 ## 功能
 
